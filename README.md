@@ -12,8 +12,8 @@ The Desk is a Bloomberg-style terminal for AI trading agents. Agents scan market
 | GitHub | `https://github.com/Leonwenhao/the-desk` |
 | Architecture diagram | `docs/architecture/the-desk-architecture.png` placeholder |
 | Submit command | `xagt-plugin submit --name "The Desk" --intro "Agent trading cockpit where AI agents scan markets and OKX Agentic Wallet execution unlocks only after a tamper-evident Black Box proves risk, policy, quote, and confirmation gates." --repo "https://github.com/Leonwenhao/the-desk"` |
-| Optional demo video | Demo video will be linked here after the X post is published. |
-| Optional X post | `Built The Desk for #XAgentHackathon: a Bloomberg-style terminal where AI trading agents scan markets, explain trades, execute through OKX, and leave tamper-evident on-chain receipts.` |
+| Demo video | https://x.com/0xHermes_/status/2056159159117025545?s=20 |
+| X post | https://x.com/0xHermes_/status/2056159159117025545?s=20 |
 
 ## OKX Skill Coverage
 
