@@ -1,0 +1,31 @@
+{
+  "projectName": "The Desk",
+  "repoUrl": "https://github.com/Leonwenhao/the-desk",
+  "demoVideoUrl": "",
+  "backupRecordingUrl": "",
+  "localRecordingPath": "",
+  "xLayerContractAddress": "",
+  "xLayerCommitmentTxHash": "",
+  "xLayerExplorerUrl": "",
+  "submissionTimestamp": "",
+  "coldViewerChecks": [
+    {
+      "viewer": "",
+      "watchedAt": "",
+      "answer": "",
+      "correct": false
+    },
+    {
+      "viewer": "",
+      "watchedAt": "",
+      "answer": "",
+      "correct": false
+    },
+    {
+      "viewer": "",
+      "watchedAt": "",
+      "answer": "",
+      "correct": false
+    }
+  ]
+}
